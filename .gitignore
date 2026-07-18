@@ -1,0 +1,24 @@
+# Login credentials — never commit. Copy cookie.txt.example -> cookie.txt.
+cookie.txt
+cli/cookie.txt
+
+# Self-launched Chrome profile (holds live session)
+.chrome-profile/
+cli/.chrome-profile/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS / tooling
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Analysis scratch / captured site samples (may contain personal data)
+scratch/

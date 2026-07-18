@@ -1,0 +1,3 @@
+# 把浏览器登录华科智慧课程后的 Cookie 复制到这里，删掉本说明，保留一行形如：
+# route=xxx; JSESSIONID=xxxxxxxx; website_fid=xxxx; ...
+# 然后把本文件另存为 cookie.txt（同目录）。cookie.txt 已被 .gitignore 忽略，等同登录凭证，切勿提交/外传。
